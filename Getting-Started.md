@@ -6,7 +6,7 @@ Use services.AddCloudIOLogging extension to configure your log targets and other
 
 Add a using directive to CloudIO.Logging namespace if you cannot see the extension.
 
-`public void ConfigureServices(IServiceCollection services)`
-`{`
-    `services.AddCloudIOLogging();`
-`}`
+`public void ConfigureServices(IServiceCollection services)
+{
+    services.AddCloudIOLogging();
+}`

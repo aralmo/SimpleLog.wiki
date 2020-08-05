@@ -1,4 +1,4 @@
-# Getting started with Dependency Injection
+# Dependency Injection
 
 Add a reference to SimpleLog in your project.
 
@@ -14,7 +14,7 @@ public void ConfigureServices(IServiceCollection services)
 ```
 If you do not configure any target CloudIOLogging will be initialized by default with a ConsoleLogger target.
 
-# Getting started with LogBuilder
+# LogBuilder
 
 You can also use SimpleLog without dependency injection in the same way. Just instantiate a LogBuilder, use the same extensions to configure targets and call the Build method to get the ILogger instance.
 

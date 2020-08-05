@@ -12,7 +12,7 @@ public void ConfigureServices(IServiceCollection services)
     services.AddSimpleLog();
 }
 ```
-If you do not configure any target CloudIOLogging will be initialized by default with a ConsoleLogger target.
+If you do not configure any target it will be initialized by default with a ConsoleLogger target.
 
 # LogBuilder
 
@@ -104,7 +104,7 @@ services.AddSimpleLog(configuration =>
 ```
 # Formatting
 
-You can format CloudIOLogger targets by using the formatter parameter in the configuration extensions.
+You can format targets by using the formatter parameter in the configuration extensions.
 ```
 services.AddSimpleLog(configure =>
 {

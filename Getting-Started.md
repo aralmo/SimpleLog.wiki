@@ -1,3 +1,14 @@
+# Usings
+
+If some of the configuration extensions are not found add the following usings to your class.
+
+//for the addsimplelog services extension.
+using SimpleLog;
+//for console target configuration extensions
+using SimpleLog.ConsoleTarget;
+//for filetarget configuration extensions.
+using SimpleLog.FileTarget;
+
 # Dependency Injection
 
 Add a reference to SimpleLog in your project.
